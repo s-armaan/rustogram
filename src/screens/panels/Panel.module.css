@@ -1,0 +1,63 @@
+/* 397px flyout between the collapsed sidebar and the page. Below 1000px it overlays the page. */
+.panel {
+  position: relative;
+  z-index: var(--z-panel);
+  flex: none;
+  width: var(--rg-panel-w);
+  height: 100%;
+  overflow-y: auto;
+  background: var(--rg-color-bg-primary);
+  border-right: 1px solid var(--rg-color-border-default);
+}
+
+@media (max-width: 999px) {
+  .panel {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: var(--rg-sidebar-w-collapsed);
+    box-shadow: var(--rg-shadow-popover);
+  }
+}
+
+.title {
+  padding: var(--rg-space-xl) var(--rg-space-xl) var(--rg-space-md);
+  font: var(--rg-text-heading-l);
+  letter-spacing: -0.2px;
+}
+
+.groupTitle,
+.sectionHeader h3 {
+  font: var(--rg-text-body-m-strong);
+}
+
+.groupTitle {
+  padding: var(--rg-space-lg) var(--rg-space-xl) var(--rg-space-sm);
+}
+
+.searchWrap {
+  padding: var(--rg-space-xs) var(--rg-space-xl) var(--rg-space-xl);
+}
+
+.divider {
+  height: 1px;
+  background: var(--rg-color-border-default);
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--rg-space-lg) var(--rg-space-xl) var(--rg-space-sm);
+}
+
+.clear {
+  font: var(--rg-text-body-m-strong);
+  color: var(--rg-color-action-primary);
+}
+
+.empty {
+  padding: var(--rg-space-xl);
+  font: var(--rg-text-body-m);
+  color: var(--rg-color-text-secondary);
+}

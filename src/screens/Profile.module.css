@@ -1,0 +1,98 @@
+.page {
+  container-type: inline-size;
+  min-height: 100%;
+}
+
+.content {
+  width: 100%;
+  max-width: 935px;
+  margin: 0 auto;
+  padding: var(--rg-space-2xl) var(--rg-space-xl) var(--rg-space-3xl);
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--rg-space-2xl);
+  padding-bottom: var(--rg-space-2xl);
+}
+
+.avatarWrap {
+  display: flex;
+  flex: none;
+  justify-content: center;
+  width: 260px;
+}
+
+.info {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: var(--rg-space-lg);
+  min-width: 0;
+  padding-top: 0;
+}
+
+.nameRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--rg-space-md);
+}
+
+.username {
+  font: var(--rg-text-heading-l);
+  letter-spacing: -0.2px;
+}
+
+.stats {
+  display: flex;
+  gap: var(--rg-space-2xl);
+  font: var(--rg-text-body-m);
+}
+
+.stats strong,
+.bio strong {
+  font: var(--rg-text-body-m-strong);
+}
+
+.bio {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font: var(--rg-text-body-m);
+}
+
+.link {
+  font: var(--rg-text-body-m-strong);
+  color: var(--rg-color-text-link);
+}
+
+.highlights {
+  display: flex;
+  gap: var(--rg-space-2xl);
+  padding: var(--rg-space-xl) 0 var(--rg-space-3xl);
+  overflow-x: auto;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--rg-space-xs);
+}
+
+/* Narrow windows: stack the avatar above the info block. */
+@container (max-width: 640px) {
+  .header {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .nameRow,
+  .stats {
+    justify-content: center;
+  }
+  .avatarWrap {
+    width: auto;
+  }
+}

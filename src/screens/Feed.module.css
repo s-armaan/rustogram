@@ -1,0 +1,144 @@
+/* The page is a size container: the right rail and gap respond to the space left next to the sidebar / panel. */
+.page {
+  container-type: inline-size;
+  min-height: 100%;
+  padding-top: var(--rg-space-xl);
+}
+
+.layout {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: var(--rg-space-2xl);
+}
+
+.feed {
+  flex: none;
+  width: min(470px, 100%);
+  padding-bottom: var(--rg-space-3xl);
+}
+
+.rail {
+  position: sticky;
+  top: var(--rg-space-xl);
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--rg-space-lg);
+  width: 320px;
+}
+
+@container (min-width: 980px) {
+  .layout {
+    gap: 64px;
+  }
+}
+
+/* Below ~880px of free width the rail no longer fits next to the 470px feed column. */
+@container (max-width: 879px) {
+  .rail {
+    display: none;
+  }
+}
+
+.stories {
+  display: flex;
+  gap: var(--rg-space-md);
+  padding-bottom: var(--rg-space-lg);
+  margin-bottom: var(--rg-space-sm);
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.stories::-webkit-scrollbar {
+  display: none;
+}
+
+.account {
+  display: flex;
+  align-items: center;
+  gap: var(--rg-space-md);
+  padding: var(--rg-space-sm) 0;
+}
+
+.accountText {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.handle {
+  font: var(--rg-text-body-m-strong);
+}
+
+.name {
+  font: var(--rg-text-body-m);
+  color: var(--rg-color-text-secondary);
+}
+
+.suggestionsHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--rg-space-sm) 0;
+}
+
+.suggestionsTitle {
+  font: var(--rg-text-body-m-strong);
+  color: var(--rg-color-text-secondary);
+}
+
+.seeAll {
+  font: var(--rg-text-body-s-strong);
+}
+
+.suggestions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--rg-space-xs);
+}
+
+.footer {
+  font: var(--rg-text-body-s);
+  color: var(--rg-color-text-secondary);
+}
+
+/* ---- Loading skeleton ---- */
+.skeletonFeed {
+  display: flex;
+  flex-direction: column;
+}
+
+.storySkeleton {
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--rg-space-sm);
+  width: 80px;
+}
+
+.postSkeleton {
+  display: flex;
+  flex-direction: column;
+  gap: var(--rg-space-md);
+}
+
+.postSkeletonHeader,
+.railSkeletonRow {
+  display: flex;
+  align-items: center;
+  gap: var(--rg-space-md);
+  padding: var(--rg-space-xs) 0;
+}
+
+.skeletonCol {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.skeletonActions {
+  display: flex;
+  gap: var(--rg-space-lg);
+}

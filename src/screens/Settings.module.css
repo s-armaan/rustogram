@@ -1,0 +1,120 @@
+.page {
+  display: flex;
+  height: 100%;
+}
+
+.menu {
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  width: 320px;
+  overflow-y: auto;
+  border-right: 1px solid var(--rg-color-border-default);
+}
+
+@media (max-width: 999px) {
+  .menu {
+    width: 240px;
+  }
+}
+
+.menuTitle {
+  padding: var(--rg-space-2xl) var(--rg-space-xl) var(--rg-space-lg);
+  font: var(--rg-text-heading-l);
+  letter-spacing: -0.2px;
+}
+
+.menuItem {
+  padding: var(--rg-space-lg) var(--rg-space-xl);
+  border-left: 2px solid transparent;
+  font: var(--rg-text-body-m);
+  text-align: left;
+}
+
+.menuItem:hover {
+  background: var(--rg-color-bg-hover);
+}
+
+.selected {
+  border-left-color: var(--rg-color-text-primary);
+  background: var(--rg-color-bg-hover);
+  font: var(--rg-text-body-m-strong);
+}
+
+.content {
+  flex: 1;
+  min-width: 0;
+  overflow-y: auto;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  gap: var(--rg-space-xl);
+  max-width: 560px;
+  margin: 0 auto;
+  padding: var(--rg-space-2xl) var(--rg-space-xl) var(--rg-space-3xl);
+}
+
+.title {
+  font: var(--rg-text-heading-l);
+  letter-spacing: -0.2px;
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  gap: var(--rg-space-lg);
+  padding: var(--rg-space-lg);
+  border-radius: var(--rg-radius-xl);
+  background: var(--rg-color-bg-hover);
+}
+
+.cardText {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.cardName {
+  font: var(--rg-text-body-m-strong);
+}
+
+.cardSub {
+  font: var(--rg-text-body-m);
+  color: var(--rg-color-text-secondary);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--rg-space-xl);
+}
+
+.toggleRow {
+  display: flex;
+  align-items: center;
+  gap: var(--rg-space-lg);
+}
+
+.toggleText {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.toggleTitle {
+  font: var(--rg-text-body-m-strong);
+}
+
+.toggleDesc {
+  font: var(--rg-text-body-s);
+  color: var(--rg-color-text-secondary);
+}
+
+.para {
+  font: var(--rg-text-body-m);
+  color: var(--rg-color-text-secondary);
+}

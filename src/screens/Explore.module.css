@@ -1,0 +1,29 @@
+.page {
+  container-type: inline-size;
+  min-height: 100%;
+}
+
+.content {
+  width: 100%;
+  max-width: 935px;
+  margin: 0 auto;
+  padding: var(--rg-space-xl) var(--rg-space-xl) var(--rg-space-3xl);
+}
+
+.chips {
+  display: flex;
+  gap: var(--rg-space-sm);
+  padding: var(--rg-space-lg) 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.chips::-webkit-scrollbar {
+  display: none;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-auto-flow: dense;
+  gap: var(--rg-space-xs);
+}

@@ -1,0 +1,160 @@
+.page {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: var(--rg-space-md) var(--rg-space-xl);
+}
+
+/* The reel keeps a 9:16 ratio and takes the full available height (max 760px). */
+.reelRow {
+  display: flex;
+  align-items: flex-end;
+  gap: var(--rg-space-lg);
+  height: 100%;
+  max-height: 760px;
+}
+
+.video {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+  aspect-ratio: 9 / 16;
+  padding: var(--rg-space-lg);
+  overflow: hidden;
+  border-radius: var(--rg-radius-lg);
+  color: var(--rg-color-text-on-action);
+}
+
+.scrimTop,
+.scrimBottom {
+  position: absolute;
+  left: 0;
+  right: 0;
+  pointer-events: none;
+}
+.scrimTop {
+  top: 0;
+  height: 120px;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.4), transparent);
+}
+.scrimBottom {
+  bottom: 0;
+  height: 42%;
+  background: linear-gradient(to bottom, transparent, rgba(0, 0, 0, 0.65));
+}
+
+.top,
+.bottom {
+  position: relative;
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.title {
+  font: var(--rg-text-heading-m);
+}
+
+.bottom {
+  display: flex;
+  flex-direction: column;
+  gap: var(--rg-space-md);
+}
+
+.userRow {
+  display: flex;
+  align-items: center;
+  gap: var(--rg-space-sm);
+}
+
+.handle {
+  font: var(--rg-text-body-m-strong);
+}
+
+.follow {
+  padding: var(--rg-space-xs) var(--rg-space-md);
+  border: 1px solid currentColor;
+  border-radius: var(--rg-radius-md);
+  font: var(--rg-text-body-s-strong);
+}
+
+.caption {
+  font: var(--rg-text-body-m);
+}
+
+.audio {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font: var(--rg-text-body-s);
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--rg-space-xl);
+  padding-bottom: 2px;
+}
+
+.action {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--rg-space-xs);
+  color: var(--rg-color-icon-primary);
+}
+
+.count {
+  font: var(--rg-text-body-s-strong);
+  color: var(--rg-color-text-primary);
+}
+
+.liked {
+  color: var(--rg-color-action-like);
+}
+
+.cover {
+  width: 28px;
+  height: 28px;
+  border-radius: var(--rg-radius-sm);
+  outline: 2px solid var(--rg-color-border-default);
+}
+
+.nav {
+  position: absolute;
+  top: 50%;
+  right: var(--rg-space-xl);
+  display: flex;
+  flex-direction: column;
+  gap: var(--rg-space-md);
+  transform: translateY(-50%);
+}
+
+.navButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: var(--rg-radius-full);
+  background: var(--rg-color-bg-hover);
+  color: var(--rg-color-icon-primary);
+}
+
+.navButton:disabled {
+  opacity: 0.35;
+}
+
+@media (max-width: 999px) {
+  .nav {
+    right: var(--rg-space-sm);
+  }
+}

@@ -1,0 +1,168 @@
+.page {
+  display: flex;
+  height: 100%;
+}
+
+.list {
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  width: 380px;
+  min-height: 0;
+  border-right: 1px solid var(--rg-color-border-default);
+}
+
+@media (max-width: 1279px) {
+  .list {
+    width: 320px;
+  }
+}
+
+.listHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--rg-space-xl);
+}
+
+.account {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--rg-space-sm);
+  font: var(--rg-text-heading-m);
+}
+
+.subheader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--rg-space-sm) var(--rg-space-xl) var(--rg-space-md);
+  font: var(--rg-text-body-m-strong);
+}
+
+.subheader h2 {
+  font: var(--rg-text-body-m-strong);
+}
+
+.requests {
+  font: var(--rg-text-body-m-strong);
+  color: var(--rg-color-text-link);
+}
+
+.chats {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+}
+
+.thread {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+}
+
+.threadHeader {
+  display: flex;
+  align-items: center;
+  gap: var(--rg-space-md);
+  padding: var(--rg-space-lg) var(--rg-space-xl);
+  border-bottom: 1px solid var(--rg-color-border-default);
+}
+
+.threadTitle {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.threadName {
+  font: var(--rg-text-body-m-strong);
+}
+
+.status {
+  font: var(--rg-text-body-s);
+  color: var(--rg-color-text-secondary);
+}
+
+.threadActions {
+  display: flex;
+  gap: var(--rg-space-lg);
+}
+
+/* Messages sit at the bottom of the pane; older ones scroll above (margin-top:auto spacer). */
+.messages {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: var(--rg-space-sm);
+  min-height: 0;
+  padding: var(--rg-space-xl);
+  overflow-y: auto;
+}
+
+.messages::before {
+  content: "";
+  margin-top: auto;
+}
+
+.stamp {
+  padding: var(--rg-space-sm) 0;
+  text-align: center;
+  font: var(--rg-text-body-s);
+  color: var(--rg-color-text-secondary);
+}
+
+.row {
+  display: flex;
+  align-items: flex-end;
+  gap: var(--rg-space-sm);
+}
+
+.mine {
+  justify-content: flex-end;
+}
+
+.avatarSpacer {
+  flex: none;
+  width: 24px;
+}
+
+.photo {
+  display: block;
+  width: 220px;
+  height: 260px;
+  max-height: 40vh;
+  border-radius: var(--rg-radius-xl);
+}
+
+.composer {
+  padding: var(--rg-space-lg) var(--rg-space-xl) var(--rg-space-xl);
+}
+
+.pill {
+  display: flex;
+  align-items: center;
+  gap: var(--rg-space-md);
+  height: 44px;
+  padding: 0 var(--rg-space-lg);
+  border: 1px solid var(--rg-color-border-default);
+  border-radius: var(--rg-radius-full);
+}
+
+.input {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  font: var(--rg-text-body-m);
+}
+
+.send {
+  font: var(--rg-text-body-m-strong);
+  color: var(--rg-color-action-primary);
+}

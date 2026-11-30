@@ -1,0 +1,130 @@
+.root {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  padding: var(--rg-space-md) var(--rg-space-lg);
+  border-bottom: 1px solid var(--rg-color-border-default);
+}
+
+.title {
+  flex: 1;
+  text-align: center;
+  font: var(--rg-text-body-m-strong);
+}
+
+.headerSpacer {
+  width: 24px;
+}
+
+.drop {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--rg-space-lg);
+  padding: var(--rg-space-xl);
+  text-align: center;
+}
+
+.dragging {
+  background: var(--rg-color-bg-hover);
+}
+
+.dropTitle {
+  font: var(--rg-text-heading-l);
+  letter-spacing: -0.2px;
+}
+
+.or {
+  margin-top: var(--rg-space-lg);
+  font: var(--rg-text-body-s);
+  color: var(--rg-color-text-secondary);
+}
+
+.samples {
+  display: flex;
+  gap: var(--rg-space-sm);
+}
+
+.sample {
+  width: 56px;
+  height: 56px;
+  border-radius: var(--rg-radius-md);
+}
+
+.sample:hover {
+  outline: 2px solid var(--rg-color-action-primary);
+  outline-offset: 2px;
+}
+
+.compose {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+}
+
+.preview {
+  flex: 1;
+  min-width: 0;
+}
+
+.details {
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  gap: var(--rg-space-lg);
+  width: 360px;
+  padding: var(--rg-space-lg);
+  border-left: 1px solid var(--rg-color-border-default);
+}
+
+@media (max-width: 999px) {
+  .details {
+    width: 280px;
+  }
+}
+
+.user {
+  display: flex;
+  align-items: center;
+  gap: var(--rg-space-md);
+}
+
+.handle {
+  font: var(--rg-text-body-m-strong);
+}
+
+.caption {
+  flex: 1;
+  min-height: 120px;
+  max-height: 200px;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  resize: none;
+  background: transparent;
+  font: var(--rg-text-body-m);
+}
+
+.count {
+  text-align: right;
+  font: var(--rg-text-body-s);
+  color: var(--rg-color-text-secondary);
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--rg-space-md) 0;
+  border-top: 1px solid var(--rg-color-border-default);
+  font: var(--rg-text-body-m);
+  text-align: left;
+}

@@ -1,0 +1,44 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background: var(--rg-color-bg-primary);
+}
+
+/* No custom title bar (macOS / Linux): the overlays and modals start at the top of the window. */
+.app[data-titlebar='false'] {
+  --rg-titlebar-h: 0px;
+}
+
+.banner {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  gap: var(--rg-space-sm);
+  padding: var(--rg-space-sm) var(--rg-space-lg);
+  background: var(--rg-color-bg-hover);
+  font: var(--rg-text-body-s-strong);
+}
+
+.body {
+  position: relative;
+  display: flex;
+  flex: 1;
+  min-height: 0;
+}
+
+.main {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  overflow-y: auto;
+  outline: none;
+}
+
+/* These screens manage their own scrolling panes. */
+.main[data-route='reels'],
+.main[data-route='messages'],
+.main[data-route='settings'] {
+  overflow: hidden;
+}
