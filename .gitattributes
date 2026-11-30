@@ -1,0 +1,8 @@
+# Keep line endings identical on every platform (CI runs on Windows, macOS and Linux; rustfmt and Prettier-style checks are line-ending sensitive).
+* text=auto eol=lf
+
+# Binary assets
+*.png binary
+*.ico binary
+*.icns binary
+*.woff2 binary
