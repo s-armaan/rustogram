@@ -1,0 +1,31 @@
+.root {
+  display: inline-flex;
+  flex: none;
+  border-radius: var(--rg-radius-full);
+}
+
+.unseen {
+  padding: var(--rg-space-2xs);
+  background: var(--rg-photo-story);
+}
+
+.seen {
+  padding: var(--rg-space-2xs);
+  background: var(--rg-color-border-default);
+}
+
+.gap {
+  display: inline-flex;
+  border-radius: var(--rg-radius-full);
+}
+
+.unseen .gap,
+.seen .gap {
+  padding: var(--rg-space-2xs);
+  background: var(--rg-color-bg-primary);
+}
+
+.photo {
+  display: block;
+  border-radius: var(--rg-radius-full);
+}

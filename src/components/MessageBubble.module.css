@@ -1,0 +1,18 @@
+.bubble {
+  max-width: min(360px, 70%);
+  padding: var(--rg-space-sm) var(--rg-space-md);
+  border-radius: var(--rg-radius-xl);
+  font: var(--rg-text-body-m);
+  overflow-wrap: anywhere;
+  user-select: text;
+}
+
+.received {
+  background: var(--rg-color-bg-hover);
+  color: var(--rg-color-text-primary);
+}
+
+.sent {
+  background: var(--rg-color-action-primary);
+  color: var(--rg-color-text-on-action);
+}

@@ -1,0 +1,16 @@
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: var(--rg-space-2xl);
+  z-index: var(--z-toast);
+  display: flex;
+  align-items: center;
+  gap: var(--rg-space-sm);
+  padding: var(--rg-space-md) var(--rg-space-lg);
+  transform: translateX(-50%);
+  font: var(--rg-text-body-m-strong);
+  background: var(--rg-color-bg-elevated);
+  border: 1px solid var(--rg-color-border-default);
+  border-radius: var(--rg-radius-lg);
+  box-shadow: var(--rg-shadow-popover);
+}

@@ -1,0 +1,50 @@
+.tile {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  overflow: hidden;
+  color: var(--rg-color-text-on-action);
+}
+
+/* 2x2 feature tile: overrides the square aspect-ratio so it spans two grid cells. */
+.tile.large {
+  grid-column: span 2;
+  grid-row: span 2;
+  aspect-ratio: auto;
+  height: 100%;
+}
+
+.badge {
+  position: absolute;
+  top: var(--rg-space-md);
+  right: var(--rg-space-md);
+}
+
+.filled {
+  fill: currentColor;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--rg-space-xl);
+  background: rgba(0, 0, 0, 0.35);
+  opacity: 0;
+  transition: opacity 0.12s ease;
+}
+
+.tile:hover .overlay,
+.tile:focus-visible .overlay {
+  opacity: 1;
+}
+
+.stat {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--rg-space-sm);
+  font: var(--rg-text-body-m-strong);
+}

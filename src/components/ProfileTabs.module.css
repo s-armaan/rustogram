@@ -1,0 +1,24 @@
+.tabs {
+  display: flex;
+  justify-content: center;
+  gap: var(--rg-space-3xl);
+  border-top: 1px solid var(--rg-color-border-default);
+}
+
+.tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: -1px;
+  padding: var(--rg-space-lg) 0;
+  border-top: 1px solid transparent;
+  font: var(--rg-text-body-s-strong);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--rg-color-text-secondary);
+}
+
+.active {
+  border-top-color: var(--rg-color-text-primary);
+  color: var(--rg-color-text-primary);
+}

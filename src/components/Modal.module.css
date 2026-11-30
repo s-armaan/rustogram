@@ -1,0 +1,30 @@
+.scrim {
+  position: fixed;
+  inset: var(--rg-titlebar-h) 0 0 0;
+  z-index: var(--z-overlay);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.65);
+  color: var(--rg-color-text-on-action);
+}
+
+.close {
+  position: absolute;
+  top: var(--rg-space-xl);
+  right: var(--rg-space-xl);
+  z-index: 1;
+}
+
+.dialog {
+  position: relative;
+  display: flex;
+  color: var(--rg-color-text-primary); /* the scrim is white for the close button; the dialog is not */
+  width: min(var(--w), calc(100vw - 96px));
+  height: min(var(--h), calc(100vh - var(--rg-titlebar-h) - 96px));
+  overflow: hidden;
+  background: var(--rg-color-bg-elevated);
+  border-radius: var(--rg-radius-xl);
+  box-shadow: var(--rg-shadow-modal);
+  outline: none;
+}

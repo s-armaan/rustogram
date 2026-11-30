@@ -1,0 +1,14 @@
+.button {
+  display: inline-flex;
+  flex: none;
+  color: var(--rg-color-icon-primary);
+}
+
+/* Tone modifiers come after .button in this file so the cascade is deterministic. */
+.secondary {
+  color: var(--rg-color-icon-secondary);
+}
+
+.inherit {
+  color: inherit;
+}

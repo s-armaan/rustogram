@@ -1,0 +1,50 @@
+.bar {
+  position: relative;
+  z-index: var(--z-titlebar); /* keeps flyout / dialog shadows underneath the title bar */
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: var(--rg-space-sm);
+  height: var(--rg-titlebar-h);
+  padding-left: var(--rg-space-md);
+  background: var(--rg-color-bg-secondary);
+  border-bottom: 1px solid var(--rg-color-border-default);
+}
+
+/* Let clicks on the decorative parts fall through to the drag region. */
+.bar > *:not(.controls) {
+  pointer-events: none;
+}
+
+.title {
+  font: var(--rg-text-body-s);
+  color: var(--rg-color-text-primary);
+}
+
+.spacer {
+  flex: 1;
+}
+
+.controls {
+  display: flex;
+  height: 100%;
+}
+
+.control {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 100%;
+  color: var(--rg-color-icon-primary);
+}
+
+.control:hover {
+  background: var(--rg-color-bg-hover);
+}
+
+/* Windows 11 close-button red (platform convention, not a brand token). */
+.close:hover {
+  background: #c42b1c;
+  color: #ffffff;
+}

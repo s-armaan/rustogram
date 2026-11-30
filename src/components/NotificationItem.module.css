@@ -1,0 +1,27 @@
+.row {
+  display: flex;
+  align-items: center;
+  gap: var(--rg-space-md);
+  padding: var(--rg-space-sm) var(--rg-space-xl);
+}
+
+.text {
+  flex: 1;
+  min-width: 0;
+  font: var(--rg-text-body-m);
+}
+
+.text strong {
+  font: var(--rg-text-body-m-strong);
+}
+
+.time {
+  color: var(--rg-color-text-secondary);
+}
+
+.thumb {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--rg-radius-sm);
+}

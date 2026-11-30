@@ -1,0 +1,107 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  background: var(--rg-color-bg-primary);
+  border-bottom: 1px solid var(--rg-color-border-default);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: var(--rg-space-md);
+  padding: var(--rg-space-sm) 0;
+}
+
+.meta {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: var(--rg-space-xs);
+  min-width: 0;
+  font: var(--rg-text-body-m);
+}
+
+.user {
+  font: var(--rg-text-body-m-strong);
+}
+
+.dot,
+.time {
+  color: var(--rg-color-text-secondary);
+}
+
+.hoverable:hover {
+  color: var(--rg-color-icon-secondary);
+}
+
+.media {
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: var(--rg-radius-sm);
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: var(--rg-space-lg);
+  padding: var(--rg-space-md) 0;
+}
+
+.spacer {
+  flex: 1;
+}
+
+.liked {
+  color: var(--rg-color-action-like);
+  animation: pop 0.25s ease;
+}
+
+@keyframes pop {
+  0% {
+    transform: scale(0.7);
+  }
+  60% {
+    transform: scale(1.25);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: var(--rg-space-xs);
+  padding-bottom: var(--rg-space-lg);
+}
+
+.likes {
+  font: var(--rg-text-body-m-strong);
+}
+
+.caption {
+  font: var(--rg-text-body-m);
+  overflow-wrap: anywhere;
+}
+
+.caption strong {
+  font: var(--rg-text-body-m-strong);
+}
+
+.link {
+  align-self: flex-start;
+  font: var(--rg-text-body-m);
+  color: var(--rg-color-text-secondary);
+}
+
+.addComment {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: var(--rg-space-sm);
+  font: var(--rg-text-body-m);
+  color: var(--rg-color-text-secondary);
+  text-align: left;
+}

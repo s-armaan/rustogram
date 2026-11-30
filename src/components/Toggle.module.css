@@ -1,0 +1,27 @@
+.toggle {
+  display: inline-flex;
+  align-items: center;
+  flex: none;
+  width: 44px;
+  height: 24px;
+  padding: 2px;
+  border-radius: var(--rg-radius-full);
+  background: var(--rg-color-border-default);
+  transition: background-color 0.15s ease;
+}
+
+.on {
+  background: var(--rg-color-action-primary);
+}
+
+.knob {
+  width: 20px;
+  height: 20px;
+  border-radius: var(--rg-radius-full);
+  background: var(--rg-color-text-on-action);
+  transition: transform 0.15s ease;
+}
+
+.on .knob {
+  transform: translateX(20px);
+}

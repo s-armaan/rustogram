@@ -1,0 +1,119 @@
+/*
+ * Rustogram design tokens.
+ * Source of truth: Figma file "Rustogram — Desktop App" (variable collections
+ * Primitives / Color [Light, Dark] / Spacing / Radius + text, paint and effect styles).
+ * Names match the Figma code syntax: var(--rg-<collection path>).
+ */
+
+:root {
+  /* ---- Primitives ---- */
+  --rg-neutral-0: #ffffff;
+  --rg-neutral-50: #fafafa;
+  --rg-neutral-100: #efefef;
+  --rg-neutral-200: #dbdbdb;
+  --rg-neutral-400: #a8a8a8;
+  --rg-neutral-500: #737373;
+  --rg-neutral-700: #363636;
+  --rg-neutral-800: #262626;
+  --rg-neutral-850: #1c1c1c;
+  --rg-neutral-900: #121212;
+  --rg-neutral-950: #000000;
+  --rg-blue-400: #4cb5f9;
+  --rg-blue-500: #0095f6;
+  --rg-blue-600: #1877f2;
+  --rg-blue-700: #00376b;
+  --rg-red-500: #ed4956;
+  --rg-green-500: #58c322;
+  --rg-brand-orange: #f58529;
+  --rg-brand-pink: #dd2a7b;
+  --rg-brand-purple: #8134af;
+  --rg-brand-indigo: #515bd4;
+  --rg-brand-rust: #d9480f;
+
+  /* ---- Semantic color: Light ---- */
+  --rg-color-bg-primary: var(--rg-neutral-0);
+  --rg-color-bg-secondary: var(--rg-neutral-50);
+  --rg-color-bg-elevated: var(--rg-neutral-0);
+  --rg-color-bg-hover: var(--rg-neutral-100);
+  --rg-color-border-default: var(--rg-neutral-200);
+  --rg-color-text-primary: var(--rg-neutral-800);
+  --rg-color-text-secondary: var(--rg-neutral-500);
+  --rg-color-text-on-action: var(--rg-neutral-0);
+  --rg-color-text-link: var(--rg-blue-700);
+  --rg-color-icon-primary: var(--rg-neutral-800);
+  --rg-color-icon-secondary: var(--rg-neutral-500);
+  --rg-color-action-primary: var(--rg-blue-500);
+  --rg-color-action-primary-hover: var(--rg-blue-600);
+  --rg-color-action-like: var(--rg-red-500);
+  --rg-color-status-online: var(--rg-green-500);
+
+  /* ---- Spacing ---- */
+  --rg-space-2xs: 2px;
+  --rg-space-xs: 4px;
+  --rg-space-sm: 8px;
+  --rg-space-md: 12px;
+  --rg-space-lg: 16px;
+  --rg-space-xl: 24px;
+  --rg-space-2xl: 32px;
+  --rg-space-3xl: 48px;
+
+  /* ---- Radius ---- */
+  --rg-radius-none: 0px;
+  --rg-radius-sm: 4px;
+  --rg-radius-md: 8px;
+  --rg-radius-lg: 12px;
+  --rg-radius-xl: 16px;
+  --rg-radius-full: 999px;
+
+  /* ---- Gradients (paint styles). 135deg with stops mapped from the Figma gradient handles ---- */
+  --rg-photo-story: linear-gradient(135deg, #f58529 14.644%, #dd2a7b 39.393%, #8134af 64.142%, #515bd4 85.356%);
+  --rg-photo-logo: linear-gradient(135deg, #f58529 14.644%, #dd2a7b 50%, #8134af 85.356%);
+  --rg-photo-sunset: linear-gradient(135deg, #fdbb2d 14.644%, #f2709c 53.536%, #6a3093 85.356%);
+  --rg-photo-ocean: linear-gradient(135deg, #43cea2 14.644%, #2b8fd6 50%, #185a9d 85.356%);
+  --rg-photo-forest: linear-gradient(135deg, #c6ea8d 14.644%, #56ab2f 50%, #134e5e 85.356%);
+  --rg-photo-dusk: linear-gradient(135deg, #f8cdda 14.644%, #7f7fd5 50%, #1d2b64 85.356%);
+  --rg-photo-peach: linear-gradient(135deg, #ffe29f 14.644%, #ffa99f 50%, #ff719a 85.356%);
+  --rg-photo-ember: linear-gradient(135deg, #f6d365 14.644%, #e8590c 50%, #7a1f0b 85.356%);
+
+  /* ---- Effect styles ---- */
+  --rg-shadow-popover: 0 4px 16px rgba(0, 0, 0, 0.16);
+  --rg-shadow-modal: 0 12px 40px rgba(0, 0, 0, 0.28);
+
+  /* ---- Text styles (font shorthand) ---- */
+  --rg-font: 'Inter Variable', Inter, 'Segoe UI Variable', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --rg-text-heading-xl: 600 28px/34px var(--rg-font);
+  --rg-text-heading-l: 600 20px/24px var(--rg-font);
+  --rg-text-heading-m: 600 16px/20px var(--rg-font);
+  --rg-text-body-m: 400 14px/20px var(--rg-font);
+  --rg-text-body-m-strong: 600 14px/20px var(--rg-font);
+  --rg-text-body-s: 400 12px/16px var(--rg-font);
+  --rg-text-body-s-strong: 600 12px/16px var(--rg-font);
+  --rg-text-nav: 400 16px/20px var(--rg-font);
+  --rg-text-nav-active: 700 16px/20px var(--rg-font);
+  --rg-text-button: 600 14px/18px var(--rg-font);
+  --rg-text-wordmark: 700 22px/26px var(--rg-font);
+
+  /* ---- Layout ---- */
+  --rg-titlebar-h: 32px;
+  --rg-sidebar-w: 244px;
+  --rg-sidebar-w-collapsed: 72px;
+  --rg-panel-w: 397px;
+
+  color-scheme: light;
+}
+
+/* ---- Semantic color: Dark ---- */
+[data-theme='dark'] {
+  --rg-color-bg-primary: var(--rg-neutral-950);
+  --rg-color-bg-secondary: var(--rg-neutral-900);
+  --rg-color-bg-elevated: var(--rg-neutral-850);
+  --rg-color-bg-hover: var(--rg-neutral-800);
+  --rg-color-border-default: var(--rg-neutral-800);
+  --rg-color-text-primary: var(--rg-neutral-50);
+  --rg-color-text-secondary: var(--rg-neutral-400);
+  --rg-color-text-link: var(--rg-blue-400);
+  --rg-color-icon-primary: var(--rg-neutral-50);
+  --rg-color-icon-secondary: var(--rg-neutral-400);
+
+  color-scheme: dark;
+}

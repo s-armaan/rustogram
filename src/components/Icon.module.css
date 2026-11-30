@@ -1,0 +1,7 @@
+/*
+ * Figma keeps stroke weights in absolute pixels when an icon instance is resized, whereas SVG strokes
+ * scale with the viewBox. Non-scaling strokes make `strokeWidth` mean "pixels" like the design.
+ */
+.icon * {
+  vector-effect: non-scaling-stroke;
+}

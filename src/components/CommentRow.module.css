@@ -1,0 +1,43 @@
+.row {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--rg-space-md);
+  padding: var(--rg-space-sm) 0;
+}
+
+.text {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: var(--rg-space-xs);
+  min-width: 0;
+}
+
+.comment {
+  font: var(--rg-text-body-m);
+  overflow-wrap: anywhere;
+  user-select: text;
+}
+
+.comment strong {
+  font: var(--rg-text-body-m-strong);
+}
+
+.meta {
+  display: flex;
+  gap: var(--rg-space-md);
+  font: var(--rg-text-body-s);
+  color: var(--rg-color-text-secondary);
+}
+
+.strong {
+  font: var(--rg-text-body-s-strong);
+}
+
+.heart {
+  margin-top: var(--rg-space-xs);
+}
+
+.liked {
+  color: var(--rg-color-action-like);
+}
